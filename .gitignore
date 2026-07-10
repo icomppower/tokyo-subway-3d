@@ -1,0 +1,12 @@
+# Terrain + imagery tiles ARE committed: GitHub Pages is static (no backend),
+# so lib/tiles/ must ship with the repo.
+
+# Raw source data (regenerate via tools/gen-tokyo-data.mjs — see README)
+tools/osm-routes.json
+tools/osm-stations.json
+tools/terrain-data.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log

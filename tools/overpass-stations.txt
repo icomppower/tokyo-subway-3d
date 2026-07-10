@@ -1,0 +1,5 @@
+[out:json][timeout:120];
+(
+  node["railway"="station"]["station"="subway"](35.50,139.50,35.90,140.00);
+);
+out body;
